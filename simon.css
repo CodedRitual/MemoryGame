@@ -1,0 +1,51 @@
+h1 {
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
+
+.lights {
+    height: 150px;
+    width: 150px;
+    background-color: green;
+    border: 4px solid black;
+    margin: 1rem;
+    border-radius: 15px;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.orange {
+    background-color: orange;
+}
+.red {
+    background-color: rgb(240, 9, 136);
+}
+
+.blue {
+    background-color: skyblue;
+}
+
+.purple {
+    background-color: blueviolet;
+}
+
+
+.flash {
+    background-color: white;
+}
+
+
+.red-screen {
+    background-color: red;
+}
